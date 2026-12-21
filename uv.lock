@@ -615,7 +615,7 @@ wheels = [
 
 [[package]]
 name = "kikiri-de-inference"
-version = "0.8.0"
+version = "0.9.0"
 source = { editable = "." }
 dependencies = [
     { name = "audioseal" },
@@ -651,7 +651,7 @@ dev = [
 requires-dist = [
     { name = "audioseal", specifier = ">=0.2,<0.3" },
     { name = "huggingface-hub", specifier = ">=0.24" },
-    { name = "mideki", git = "https://github.com/ichDaheim/mideki.git?rev=1.6.0" },
+    { name = "mideki", git = "https://github.com/ichDaheim/mideki.git?rev=1.7.0" },
     { name = "numpy", specifier = ">=1.26" },
     { name = "safetensors", specifier = ">=0.4" },
     { name = "soundfile", specifier = ">=0.12" },
@@ -772,8 +772,8 @@ wheels = [
 
 [[package]]
 name = "mideki"
-version = "1.6.0"
-source = { git = "https://github.com/ichDaheim/mideki.git?rev=1.6.0#32d57aaffaf4982c1b37e8a9fefe60d14c23138a" }
+version = "1.7.0"
+source = { git = "https://github.com/ichDaheim/mideki.git?rev=1.7.0#cc8c1d0bcb99704548b4bd6474fc4ebe067ffd7b" }
 dependencies = [
     { name = "espeakng-loader" },
     { name = "phonemizer-fork" },
